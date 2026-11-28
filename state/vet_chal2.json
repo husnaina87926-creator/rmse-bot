@@ -1,6 +1,28 @@
 {
   "balance": 5114.64879958288,
-  "open": [],
+  "open": [
+    {
+      "symbol": "VETUSDT",
+      "direction": "sell",
+      "entry": 0.004816,
+      "sl": 0.005046161682658647,
+      "tp": 0.004585838317341353,
+      "lots": 2138573.6806689743,
+      "open_time": "2026-11-28 08:00:00+00:00",
+      "cost": 19.24716312602077,
+      "margin": 514.9685423050889,
+      "atr": 0.0001150808413293234,
+      "rule": {
+        "direction": "sell",
+        "when": [
+          "rsi_bear",
+          "weekend"
+        ],
+        "regime": "down"
+      },
+      "regime_at_open": "down"
+    }
+  ],
   "closed": [
     {
       "symbol": "VETUSDT",
@@ -740,6 +762,11 @@
       "time": "2026-11-28 04:53:35.142411+00:00",
       "balance": 5114.65,
       "open_positions": 0
+    },
+    {
+      "time": "2026-11-28 13:55:36.887803+00:00",
+      "balance": 5114.65,
+      "open_positions": 1
     }
   ],
   "cand_born": "2026-10-26T00:56:31.012183+00:00"
