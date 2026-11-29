@@ -1,6 +1,29 @@
 {
   "balance": 5340.800159730408,
-  "open": [],
+  "open": [
+    {
+      "symbol": "GALAUSDT",
+      "direction": "sell",
+      "entry": 0.001351,
+      "sl": 0.0014200271293273936,
+      "tp": 0.0012819728706726064,
+      "lots": 7253848.151517325,
+      "open_time": "2026-11-29 04:00:00+00:00",
+      "cost": 33.3677014969797,
+      "margin": 489.9974426349953,
+      "atr": 3.451356466369678e-05,
+      "rule": {
+        "direction": "sell",
+        "when": [
+          "rsi_bear",
+          "weak_trend",
+          "weekend"
+        ],
+        "regime": "down"
+      },
+      "regime_at_open": "down"
+    }
+  ],
   "closed": [
     {
       "symbol": "GALAUSDT",
@@ -404,6 +427,11 @@
       "time": "2026-11-29 02:38:34.736295+00:00",
       "balance": 5340.8,
       "open_positions": 0
+    },
+    {
+      "time": "2026-11-29 10:59:56.366956+00:00",
+      "balance": 5340.8,
+      "open_positions": 1
     }
   ],
   "cand_born": "2026-11-09T02:18:38.233578+00:00"
