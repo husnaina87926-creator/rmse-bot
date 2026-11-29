@@ -1,6 +1,29 @@
 {
   "balance": 5461.9663216248155,
-  "open": [],
+  "open": [
+    {
+      "symbol": "BTCUSDT",
+      "direction": "sell",
+      "entry": 59984.3,
+      "sl": 61824.991270193925,
+      "tp": 58143.60872980608,
+      "lots": 0.27857350132867176,
+      "open_time": "2026-11-29 12:00:00+00:00",
+      "cost": 33.42882015944061,
+      "margin": 835.5018237874723,
+      "atr": 920.3456350969619,
+      "rule": {
+        "direction": "sell",
+        "when": [
+          "trend_down",
+          "rsi_bull",
+          "vol_rising"
+        ],
+        "regime": "down"
+      },
+      "regime_at_open": "down"
+    }
+  ],
   "closed": [
     {
       "symbol": "BTCUSDT",
@@ -115,6 +138,11 @@
       "time": "2026-11-29 10:59:56.366956+00:00",
       "balance": 5461.97,
       "open_positions": 0
+    },
+    {
+      "time": "2026-11-29 19:07:45.842293+00:00",
+      "balance": 5461.97,
+      "open_positions": 1
     }
   ],
   "cand_born": "2026-11-23T03:25:08.301942+00:00"
