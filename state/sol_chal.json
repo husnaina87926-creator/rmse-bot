@@ -1,27 +1,6 @@
 {
-  "balance": 5248.278699406636,
-  "open": [
-    {
-      "symbol": "SOLUSDT",
-      "direction": "sell",
-      "entry": 72.04,
-      "sl": 75.45686948284956,
-      "tp": 68.62313051715046,
-      "lots": 147.55331126746972,
-      "open_time": "2026-11-27 16:00:00+00:00",
-      "cost": 20.657463577445764,
-      "margin": 531.487027185426,
-      "atr": 1.7084347414247727,
-      "rule": {
-        "direction": "sell",
-        "when": [
-          "sweep_up"
-        ],
-        "regime": "down"
-      },
-      "regime_at_open": "down"
-    }
-  ],
+  "balance": 4981.207206012518,
+  "open": [],
   "closed": [
     {
       "symbol": "SOLUSDT",
@@ -320,14 +299,29 @@
         "regime": "down"
       },
       "regime_at_open": "down"
+    },
+    {
+      "symbol": "SOLUSDT",
+      "direction": "sell",
+      "entry": 72.04,
+      "exit": 73.71,
+      "outcome": "time",
+      "lots": 147.55331126746972,
+      "pnl": -267.07,
+      "open_time": "2026-11-27 16:00:00+00:00",
+      "close_time": "2026-12-01 16:00:00+00:00",
+      "balance_after": 4981.21,
+      "rule": {
+        "direction": "sell",
+        "when": [
+          "sweep_up"
+        ],
+        "regime": "down"
+      },
+      "regime_at_open": "down"
     }
   ],
   "history": [
-    {
-      "time": "2026-08-10 20:24:41.861153+00:00",
-      "balance": 5078.87,
-      "open_positions": 1
-    },
     {
       "time": "2026-08-10 21:12:40.418701+00:00",
       "balance": 5078.87,
@@ -5322,6 +5316,11 @@
       "time": "2026-12-01 12:14:23.324070+00:00",
       "balance": 5248.28,
       "open_positions": 1
+    },
+    {
+      "time": "2026-12-02 10:57:49.204281+00:00",
+      "balance": 4981.21,
+      "open_positions": 0
     }
   ],
   "cand_born": null
