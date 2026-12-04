@@ -1,6 +1,27 @@
 {
   "balance": 3595.230279267809,
-  "open": [],
+  "open": [
+    {
+      "symbol": "XAUUSD",
+      "direction": "buy",
+      "entry": 3765.29344,
+      "sl": 3738.401148825559,
+      "tp": 3792.1857311744407,
+      "lots": 0.13173061419756307,
+      "open_time": "2026-12-04 17:00:00+00:00",
+      "cost": 5.269224567902523,
+      "margin": 99.20088349705101,
+      "atr": 13.44614558722033,
+      "rule": {
+        "direction": "buy",
+        "when": [
+          "rsi_overbought",
+          "high_vol"
+        ]
+      },
+      "regime_at_open": "down"
+    }
+  ],
   "closed": [
     {
       "symbol": "XAUUSD",
@@ -634,11 +655,6 @@
     }
   ],
   "history": [
-    {
-      "time": "2026-08-10 20:24:41.861153+00:00",
-      "balance": 5015.62,
-      "open_positions": 0
-    },
     {
       "time": "2026-08-10 21:12:40.418701+00:00",
       "balance": 5015.62,
@@ -5633,6 +5649,11 @@
       "time": "2026-12-04 08:17:46.346135+00:00",
       "balance": 3595.23,
       "open_positions": 0
+    },
+    {
+      "time": "2026-12-04 17:15:18.252807+00:00",
+      "balance": 3595.23,
+      "open_positions": 1
     }
   ],
   "cand_born": null
