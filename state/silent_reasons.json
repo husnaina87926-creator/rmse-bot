@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-05T16:24:33.523193+00:00",
+  "ts": "2026-12-05T22:45:25.290511+00:00",
   "by_account": {
     "gold": [
       {
@@ -130,52 +130,9 @@
         }
       }
     ],
-    "op": [
-      {
-        "symbol": "OPUSDT",
-        "reason": "conditions",
-        "values": {
-          "regime": "down",
-          "vals": {
-            "rsi_bear": false,
-            "high_vol": true,
-            "strong_trend": true,
-            "rsi_overbought": false
-          }
-        }
-      },
-      {
-        "symbol": "OPUSDT",
-        "reason": "conditions",
-        "values": {
-          "regime": "down",
-          "vals": {
-            "rsi_bear": false,
-            "high_vol": true,
-            "strong_trend": true,
-            "rsi_overbought": false,
-            "ema_fast_below": true,
-            "sweep_down": false
-          }
-        }
-      }
-    ],
+    "op": [],
     "sei": [],
-    "vet": [
-      {
-        "symbol": "VETUSDT",
-        "reason": "conditions",
-        "values": {
-          "regime": "down",
-          "vals": {
-            "rsi_bear": false,
-            "high_vol": true,
-            "strong_trend": true,
-            "rsi_overbought": false
-          }
-        }
-      }
-    ],
+    "vet": [],
     "gala": [
       {
         "symbol": "GALAUSDT",
@@ -222,23 +179,7 @@
         }
       }
     ],
-    "mana": [
-      {
-        "symbol": "MANAUSDT",
-        "reason": "conditions",
-        "values": {
-          "regime": "down",
-          "vals": {
-            "rsi_bear": false,
-            "high_vol": true,
-            "strong_trend": true,
-            "rsi_overbought": false,
-            "low_vol": false,
-            "session_london": true
-          }
-        }
-      }
-    ],
+    "mana": [],
     "hbar": []
   }
 }

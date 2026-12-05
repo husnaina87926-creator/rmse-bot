@@ -1,6 +1,29 @@
 {
   "balance": 5888.920804411434,
-  "open": [],
+  "open": [
+    {
+      "symbol": "OPUSDT",
+      "direction": "sell",
+      "entry": 0.0598,
+      "sl": 0.06758324922061028,
+      "tp": 0.05201675077938973,
+      "lots": 73765.96473035144,
+      "open_time": "2026-12-05 16:00:00+00:00",
+      "cost": 14.753192946070287,
+      "margin": 220.56023454375077,
+      "atr": 0.0038916246103051374,
+      "rule": {
+        "direction": "sell",
+        "when": [
+          "rsi_bear",
+          "high_vol",
+          "strong_trend"
+        ],
+        "regime": "down"
+      },
+      "regime_at_open": "down"
+    }
+  ],
   "closed": [
     {
       "symbol": "OPUSDT",
@@ -1012,6 +1035,11 @@
       "time": "2026-12-05 16:24:33.523193+00:00",
       "balance": 5888.92,
       "open_positions": 0
+    },
+    {
+      "time": "2026-12-05 22:45:25.290511+00:00",
+      "balance": 5888.92,
+      "open_positions": 1
     }
   ],
   "cand_born": "2026-10-19T00:41:00.822526+00:00"
