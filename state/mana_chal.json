@@ -1,29 +1,6 @@
 {
-  "balance": 5046.3831688328855,
-  "open": [
-    {
-      "symbol": "MANAUSDT",
-      "direction": "sell",
-      "entry": 0.0524,
-      "sl": 0.05568535416845126,
-      "tp": 0.049114645831548745,
-      "lots": 148189.67188743138,
-      "open_time": "2026-12-04 04:00:00+00:00",
-      "cost": 17.782760626491765,
-      "margin": 388.25694034507023,
-      "atr": 0.0016426770842256277,
-      "rule": {
-        "direction": "sell",
-        "when": [
-          "rsi_bear",
-          "high_vol",
-          "strong_trend"
-        ],
-        "regime": "down"
-      },
-      "regime_at_open": "down"
-    }
-  ],
+  "balance": 5515.455964463191,
+  "open": [],
   "closed": [
     {
       "symbol": "MANAUSDT",
@@ -106,6 +83,28 @@
         "when": [
           "rsi_bear",
           "weekend"
+        ],
+        "regime": "down"
+      },
+      "regime_at_open": "down"
+    },
+    {
+      "symbol": "MANAUSDT",
+      "direction": "sell",
+      "entry": 0.0524,
+      "exit": 0.04911,
+      "outcome": "tp",
+      "lots": 148189.67188743138,
+      "pnl": 469.07,
+      "open_time": "2026-12-04 04:00:00+00:00",
+      "close_time": "2026-12-04 20:00:00+00:00",
+      "balance_after": 5515.46,
+      "rule": {
+        "direction": "sell",
+        "when": [
+          "rsi_bear",
+          "high_vol",
+          "strong_trend"
         ],
         "regime": "down"
       },
@@ -1027,6 +1026,11 @@
       "time": "2026-12-04 23:57:45.888250+00:00",
       "balance": 5046.38,
       "open_positions": 1
+    },
+    {
+      "time": "2026-12-05 07:13:00.819357+00:00",
+      "balance": 5515.46,
+      "open_positions": 0
     }
   ],
   "cand_born": "2026-10-19T00:41:51.022985+00:00"

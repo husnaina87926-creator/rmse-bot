@@ -1,6 +1,29 @@
 {
   "balance": 4500.0,
-  "open": [],
+  "open": [
+    {
+      "symbol": "SOLUSDT",
+      "direction": "sell",
+      "entry": 56.27,
+      "sl": 62.20699686744945,
+      "tp": 50.33300313255056,
+      "lots": 74.04973374436969,
+      "open_time": "2026-12-05 00:00:00+00:00",
+      "cost": 10.366962724211758,
+      "margin": 208.33892588978415,
+      "atr": 2.968498433724721,
+      "rule": {
+        "direction": "sell",
+        "when": [
+          "rsi_oversold",
+          "high_vol",
+          "strong_trend"
+        ],
+        "regime": "down"
+      },
+      "regime_at_open": "down"
+    }
+  ],
   "closed": [
     {
       "symbol": "SOLUSDT",
@@ -285,6 +308,11 @@
       "time": "2026-12-04 23:57:45.888250+00:00",
       "balance": 4500.0,
       "open_positions": 0
+    },
+    {
+      "time": "2026-12-05 07:13:00.819357+00:00",
+      "balance": 4500.0,
+      "open_positions": 1
     }
   ],
   "cand_born": "2026-11-16T02:31:13.357236+00:00"
