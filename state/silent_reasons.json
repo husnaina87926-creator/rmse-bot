@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-05T07:13:00.819357+00:00",
+  "ts": "2026-12-05T16:24:33.523193+00:00",
   "by_account": {
     "gold": [
       {
@@ -139,7 +139,7 @@
           "vals": {
             "rsi_bear": false,
             "high_vol": true,
-            "strong_trend": false,
+            "strong_trend": true,
             "rsi_overbought": false
           }
         }
@@ -152,7 +152,7 @@
           "vals": {
             "rsi_bear": false,
             "high_vol": true,
-            "strong_trend": false,
+            "strong_trend": true,
             "rsi_overbought": false,
             "ema_fast_below": true,
             "sweep_down": false
@@ -185,7 +185,7 @@
           "vals": {
             "rsi_bear": false,
             "high_vol": true,
-            "strong_trend": false,
+            "strong_trend": true,
             "rsi_overbought": false
           }
         }
@@ -198,7 +198,7 @@
           "vals": {
             "rsi_bear": false,
             "high_vol": true,
-            "strong_trend": false,
+            "strong_trend": true,
             "rsi_overbought": false,
             "weak_trend": false,
             "weekend": true
@@ -222,10 +222,9 @@
         }
       }
     ],
-    "mana": [],
-    "hbar": [
+    "mana": [
       {
-        "symbol": "HBARUSDT",
+        "symbol": "MANAUSDT",
         "reason": "conditions",
         "values": {
           "regime": "down",
@@ -233,10 +232,13 @@
             "rsi_bear": false,
             "high_vol": true,
             "strong_trend": true,
-            "rsi_overbought": false
+            "rsi_overbought": false,
+            "low_vol": false,
+            "session_london": true
           }
         }
       }
-    ]
+    ],
+    "hbar": []
   }
 }
