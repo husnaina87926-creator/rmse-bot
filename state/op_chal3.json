@@ -1,29 +1,6 @@
 {
-  "balance": 5888.920804411434,
-  "open": [
-    {
-      "symbol": "OPUSDT",
-      "direction": "sell",
-      "entry": 0.0598,
-      "sl": 0.06758324922061028,
-      "tp": 0.05201675077938973,
-      "lots": 73765.96473035144,
-      "open_time": "2026-12-05 16:00:00+00:00",
-      "cost": 14.753192946070287,
-      "margin": 220.56023454375077,
-      "atr": 0.0038916246103051374,
-      "rule": {
-        "direction": "sell",
-        "when": [
-          "rsi_bear",
-          "high_vol",
-          "strong_trend"
-        ],
-        "regime": "down"
-      },
-      "regime_at_open": "down"
-    }
-  ],
+  "balance": 5300.02872397029,
+  "open": [],
   "closed": [
     {
       "symbol": "OPUSDT",
@@ -104,6 +81,28 @@
         "when": [
           "ema_fast_below",
           "sweep_down"
+        ],
+        "regime": "down"
+      },
+      "regime_at_open": "down"
+    },
+    {
+      "symbol": "OPUSDT",
+      "direction": "sell",
+      "entry": 0.0598,
+      "exit": 0.06758,
+      "outcome": "loss",
+      "lots": 73765.96473035144,
+      "pnl": -588.89,
+      "open_time": "2026-12-05 16:00:00+00:00",
+      "close_time": "2026-12-06 12:00:00+00:00",
+      "balance_after": 5300.03,
+      "rule": {
+        "direction": "sell",
+        "when": [
+          "rsi_bear",
+          "high_vol",
+          "strong_trend"
         ],
         "regime": "down"
       },
@@ -1050,6 +1049,11 @@
       "time": "2026-12-06 12:39:55.180687+00:00",
       "balance": 5888.92,
       "open_positions": 1
+    },
+    {
+      "time": "2026-12-06 20:56:59.865030+00:00",
+      "balance": 5300.03,
+      "open_positions": 0
     }
   ],
   "cand_born": "2026-10-19T00:41:00.822526+00:00"

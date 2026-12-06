@@ -1,29 +1,6 @@
 {
-  "balance": 4500.0,
-  "open": [
-    {
-      "symbol": "SOLUSDT",
-      "direction": "sell",
-      "entry": 56.27,
-      "sl": 62.20699686744945,
-      "tp": 50.33300313255056,
-      "lots": 74.04973374436969,
-      "open_time": "2026-12-05 00:00:00+00:00",
-      "cost": 10.366962724211758,
-      "margin": 208.33892588978415,
-      "atr": 2.968498433724721,
-      "rule": {
-        "direction": "sell",
-        "when": [
-          "rsi_oversold",
-          "high_vol",
-          "strong_trend"
-        ],
-        "regime": "down"
-      },
-      "regime_at_open": "down"
-    }
-  ],
+  "balance": 4050.0,
+  "open": [],
   "closed": [
     {
       "symbol": "SOLUSDT",
@@ -36,6 +13,28 @@
       "open_time": "2026-11-20 12:00:00+00:00",
       "close_time": "2026-11-23 04:00:00+00:00",
       "balance_after": 4500.0,
+      "rule": {
+        "direction": "sell",
+        "when": [
+          "rsi_oversold",
+          "high_vol",
+          "strong_trend"
+        ],
+        "regime": "down"
+      },
+      "regime_at_open": "down"
+    },
+    {
+      "symbol": "SOLUSDT",
+      "direction": "sell",
+      "entry": 56.27,
+      "exit": 62.207,
+      "outcome": "loss",
+      "lots": 74.04973374436969,
+      "pnl": -450.0,
+      "open_time": "2026-12-05 00:00:00+00:00",
+      "close_time": "2026-12-06 16:00:00+00:00",
+      "balance_after": 4050.0,
       "rule": {
         "direction": "sell",
         "when": [
@@ -333,6 +332,11 @@
       "time": "2026-12-06 12:39:55.180687+00:00",
       "balance": 4500.0,
       "open_positions": 1
+    },
+    {
+      "time": "2026-12-06 20:56:59.865030+00:00",
+      "balance": 4050.0,
+      "open_positions": 0
     }
   ],
   "cand_born": "2026-11-16T02:31:13.357236+00:00"
