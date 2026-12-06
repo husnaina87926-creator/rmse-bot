@@ -1,29 +1,6 @@
 {
-  "balance": 8212.648349503272,
-  "open": [
-    {
-      "symbol": "HBARUSDT",
-      "direction": "sell",
-      "entry": 0.04446,
-      "sl": 0.048949175754986925,
-      "tp": 0.039970824245013074,
-      "lots": 177410.5971382905,
-      "open_time": "2026-12-05 12:00:00+00:00",
-      "cost": 24.837483599360667,
-      "margin": 394.38375743841976,
-      "atr": 0.0022445878774934617,
-      "rule": {
-        "direction": "sell",
-        "when": [
-          "rsi_bear",
-          "high_vol",
-          "strong_trend"
-        ],
-        "regime": "down"
-      },
-      "regime_at_open": "down"
-    }
-  ],
+  "balance": 7391.383514552945,
+  "open": [],
   "closed": [
     {
       "symbol": "HBARUSDT",
@@ -244,14 +221,31 @@
         "regime": "down"
       },
       "regime_at_open": "down"
+    },
+    {
+      "symbol": "HBARUSDT",
+      "direction": "sell",
+      "entry": 0.04446,
+      "exit": 0.04895,
+      "outcome": "loss",
+      "lots": 177410.5971382905,
+      "pnl": -821.26,
+      "open_time": "2026-12-05 12:00:00+00:00",
+      "close_time": "2026-12-05 20:00:00+00:00",
+      "balance_after": 7391.38,
+      "rule": {
+        "direction": "sell",
+        "when": [
+          "rsi_bear",
+          "high_vol",
+          "strong_trend"
+        ],
+        "regime": "down"
+      },
+      "regime_at_open": "down"
     }
   ],
   "history": [
-    {
-      "time": "2026-08-11 05:35:11.467309+00:00",
-      "balance": 5341.54,
-      "open_positions": 0
-    },
     {
       "time": "2026-08-11 06:36:14.773115+00:00",
       "balance": 5341.54,
@@ -5246,6 +5240,11 @@
       "time": "2026-12-05 22:45:25.290511+00:00",
       "balance": 8212.65,
       "open_positions": 1
+    },
+    {
+      "time": "2026-12-06 03:42:20.945454+00:00",
+      "balance": 7391.38,
+      "open_positions": 0
     }
   ]
 }
