@@ -1,7 +1,19 @@
 {
-  "ts": "2026-12-07T02:21:36.488562+00:00",
+  "ts": "2026-12-07T11:55:23.179750+00:00",
   "by_account": {
     "gold": [
+      {
+        "symbol": "XAUUSD",
+        "reason": "conditions",
+        "values": {
+          "regime": "down",
+          "vals": {
+            "trend_up": false,
+            "rsi_overbought": false,
+            "high_vol": true
+          }
+        }
+      },
       {
         "symbol": "XAUUSD",
         "reason": "conditions",
@@ -52,8 +64,56 @@
     "op": [],
     "sei": [],
     "vet": [],
-    "gala": [],
-    "xtz": [],
+    "gala": [
+      {
+        "symbol": "GALAUSDT",
+        "reason": "conditions",
+        "values": {
+          "regime": "down",
+          "vals": {
+            "rsi_bear": false,
+            "high_vol": true,
+            "strong_trend": true,
+            "rsi_overbought": false,
+            "trend_down": true,
+            "ema_fast_below": true,
+            "weak_trend": false
+          }
+        }
+      },
+      {
+        "symbol": "GALAUSDT",
+        "reason": "conditions",
+        "values": {
+          "regime": "down",
+          "vals": {
+            "rsi_bear": false,
+            "high_vol": true,
+            "strong_trend": true,
+            "rsi_overbought": false,
+            "ema_fast_below": true,
+            "weak_trend": false
+          }
+        }
+      }
+    ],
+    "xtz": [
+      {
+        "symbol": "XTZUSDT",
+        "reason": "conditions",
+        "values": {
+          "regime": "down",
+          "vals": {
+            "rsi_bear": false,
+            "high_vol": true,
+            "strong_trend": true,
+            "rsi_overbought": false,
+            "weak_trend": false,
+            "vol_quiet": false
+          }
+        }
+      }
+    ],
     "sand": [],
     "mana": [],
     "hbar": []
