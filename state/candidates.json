@@ -72,6 +72,21 @@
       "pf": 1.2,
       "slot": 1,
       "born": "2026-11-23T03:25:08.301942+00:00"
+    },
+    {
+      "rule": {
+        "direction": "sell",
+        "when": [
+          "trend_down",
+          "high_vol"
+        ],
+        "regime": "down"
+      },
+      "score": 2296.43,
+      "return": 3061.9,
+      "pf": 1.07,
+      "slot": 2,
+      "born": "2026-12-07T03:56:30.650121+00:00"
     }
   ],
   "ETHUSDT": [
@@ -156,22 +171,6 @@
         "direction": "sell",
         "when": [
           "trend_up",
-          "ema_fast_below",
-          "rsi_bear"
-        ],
-        "regime": "down"
-      },
-      "score": 29838.12,
-      "return": 29838.12,
-      "pf": 3.13,
-      "slot": 1,
-      "born": "2026-10-19T00:40:46.743592+00:00"
-    },
-    {
-      "rule": {
-        "direction": "sell",
-        "when": [
-          "trend_up",
           "weak_trend"
         ],
         "regime": "down"
@@ -196,6 +195,21 @@
       "pf": 1.19,
       "slot": 2,
       "born": "2026-11-16T02:31:24.418821+00:00"
+    },
+    {
+      "rule": {
+        "direction": "sell",
+        "when": [
+          "rsi_bear",
+          "strong_trend"
+        ],
+        "regime": "down"
+      },
+      "score": 21939.34,
+      "return": 21939.34,
+      "pf": 1.57,
+      "slot": 1,
+      "born": "2026-12-07T03:56:52.366408+00:00"
     }
   ],
   "DOGEUSDT": [
@@ -253,21 +267,6 @@
       "rule": {
         "direction": "sell",
         "when": [
-          "ema_fast_below",
-          "sweep_down"
-        ],
-        "regime": "down"
-      },
-      "score": 14384.83,
-      "return": 14384.83,
-      "pf": 1.19,
-      "slot": 2,
-      "born": "2026-10-19T00:41:00.822526+00:00"
-    },
-    {
-      "rule": {
-        "direction": "sell",
-        "when": [
           "high_vol",
           "weekend"
         ],
@@ -285,21 +284,6 @@
       "rule": {
         "direction": "sell",
         "when": [
-          "rsi_bear",
-          "high_vol"
-        ],
-        "regime": "down"
-      },
-      "score": 11703.84,
-      "return": 11703.84,
-      "pf": 1.47,
-      "slot": 2,
-      "born": "2026-10-19T00:41:13.269904+00:00"
-    },
-    {
-      "rule": {
-        "direction": "sell",
-        "when": [
           "trend_down",
           "ema_fast_below",
           "weekend"
@@ -311,6 +295,21 @@
       "pf": 1.53,
       "slot": 1,
       "born": "2026-11-23T03:26:09.943637+00:00"
+    },
+    {
+      "rule": {
+        "direction": "sell",
+        "when": [
+          "rsi_bear",
+          "high_vol"
+        ],
+        "regime": "down"
+      },
+      "score": 15189.79,
+      "return": 11703.84,
+      "pf": 1.47,
+      "slot": 2,
+      "born": "2026-10-19T00:41:13.269904+00:00"
     }
   ],
   "VETUSDT": [
@@ -344,40 +343,25 @@
       "pf": 1.6,
       "slot": 2,
       "born": "2026-11-02T02:01:18.462878+00:00"
+    },
+    {
+      "rule": {
+        "direction": "sell",
+        "when": [
+          "ema_fast_below",
+          "rsi_bear",
+          "weekend"
+        ],
+        "regime": "down"
+      },
+      "score": 37562.15,
+      "return": 37562.15,
+      "pf": 2.08,
+      "slot": 0,
+      "born": "2026-12-07T03:57:23.382250+00:00"
     }
   ],
   "GALAUSDT": [
-    {
-      "rule": {
-        "direction": "sell",
-        "when": [
-          "trend_down",
-          "ema_fast_below",
-          "weekend"
-        ],
-        "regime": "down"
-      },
-      "score": 15717.58,
-      "return": 20956.77,
-      "pf": 1.67,
-      "slot": 1,
-      "born": "2026-10-19T00:41:29.393232+00:00"
-    },
-    {
-      "rule": {
-        "direction": "sell",
-        "when": [
-          "ema_fast_below",
-          "weekend"
-        ],
-        "regime": "down"
-      },
-      "score": 15596.98,
-      "return": 20795.97,
-      "pf": 1.71,
-      "slot": 2,
-      "born": "2026-10-19T00:41:29.393411+00:00"
-    },
     {
       "rule": {
         "direction": "sell",
@@ -393,40 +377,58 @@
       "pf": 1.69,
       "slot": 0,
       "born": "2026-11-09T02:18:38.233578+00:00"
-    }
-  ],
-  "MANAUSDT": [
+    },
     {
       "rule": {
         "direction": "sell",
         "when": [
-          "rsi_bear",
-          "weekend"
+          "trend_down",
+          "ema_fast_below",
+          "weak_trend"
         ],
         "regime": "down"
       },
-      "score": 37227.71,
-      "return": 37227.71,
-      "pf": 1.92,
-      "slot": 0,
-      "born": "2026-10-19T00:41:51.022985+00:00"
+      "score": 13150.91,
+      "return": 17534.55,
+      "pf": 1.49,
+      "slot": 1,
+      "born": "2026-12-07T03:57:34.524825+00:00"
     },
     {
       "rule": {
         "direction": "sell",
         "when": [
           "ema_fast_below",
-          "low_vol",
-          "weekend"
+          "rsi_bear",
+          "weak_trend"
         ],
         "regime": "down"
       },
-      "score": 9488.87,
-      "return": 12651.83,
-      "pf": 1.24,
-      "slot": 1,
-      "born": "2026-10-19T00:41:51.023095+00:00"
-    },
+      "score": 8898.14,
+      "return": 11864.18,
+      "pf": 1.4,
+      "slot": 2,
+      "born": "2026-12-07T03:57:34.524859+00:00"
+    }
+  ],
+  "XTZUSDT": [
+    {
+      "rule": {
+        "direction": "sell",
+        "when": [
+          "weak_trend",
+          "vol_quiet"
+        ],
+        "regime": "down"
+      },
+      "score": 10294.56,
+      "return": 10294.56,
+      "pf": 1.49,
+      "slot": 0,
+      "born": "2026-12-07T03:57:44.797025+00:00"
+    }
+  ],
+  "MANAUSDT": [
     {
       "rule": {
         "direction": "sell",
