@@ -1,29 +1,6 @@
 {
-  "balance": 7492.176465936256,
-  "open": [
-    {
-      "symbol": "ETHUSDT",
-      "direction": "sell",
-      "entry": 1405.31,
-      "sl": 1532.9291974560522,
-      "tp": 1277.6908025439477,
-      "lots": 5.607110810855197,
-      "open_time": "2026-12-06 08:00:00+00:00",
-      "cost": 33.64266486513118,
-      "margin": 393.98644468014584,
-      "atr": 63.80959872802611,
-      "rule": {
-        "direction": "sell",
-        "when": [
-          "rsi_bear",
-          "high_vol",
-          "strong_trend"
-        ],
-        "regime": "down"
-      },
-      "regime_at_open": "down"
-    }
-  ],
+  "balance": 6742.958819342631,
+  "open": [],
   "closed": [
     {
       "symbol": "ETHUSDT",
@@ -178,14 +155,31 @@
         "regime": "down"
       },
       "regime_at_open": "down"
+    },
+    {
+      "symbol": "ETHUSDT",
+      "direction": "sell",
+      "entry": 1405.31,
+      "exit": 1532.9292,
+      "outcome": "loss",
+      "lots": 5.607110810855197,
+      "pnl": -749.22,
+      "open_time": "2026-12-06 08:00:00+00:00",
+      "close_time": "2026-12-09 12:00:00+00:00",
+      "balance_after": 6742.96,
+      "rule": {
+        "direction": "sell",
+        "when": [
+          "rsi_bear",
+          "high_vol",
+          "strong_trend"
+        ],
+        "regime": "down"
+      },
+      "regime_at_open": "down"
     }
   ],
   "history": [
-    {
-      "time": "2026-08-11 15:38:47.713072+00:00",
-      "balance": 5000.0,
-      "open_positions": 0
-    },
     {
       "time": "2026-08-11 16:36:18.236044+00:00",
       "balance": 5000.0,
@@ -5180,6 +5174,11 @@
       "time": "2026-12-09 07:57:58.771957+00:00",
       "balance": 7492.18,
       "open_positions": 1
+    },
+    {
+      "time": "2026-12-09 23:18:46.412946+00:00",
+      "balance": 6742.96,
+      "open_positions": 0
     }
   ]
 }
