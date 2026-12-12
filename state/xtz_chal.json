@@ -1,17 +1,40 @@
 {
-  "balance": 5000.0,
+  "balance": 5145.190974959554,
   "open": [
     {
       "symbol": "XTZUSDT",
       "direction": "sell",
+      "entry": 0.1886,
+      "sl": 0.19820099319046935,
+      "tp": 0.17899900680953063,
+      "lots": 51446.80010244144,
+      "open_time": "2026-12-12 04:00:00+00:00",
+      "cost": 20.578720040976577,
+      "margin": 485.14332496602276,
+      "atr": 0.004800496595234687,
+      "rule": {
+        "direction": "sell",
+        "when": [
+          "weak_trend",
+          "vol_quiet"
+        ],
+        "regime": "down"
+      },
+      "regime_at_open": "down"
+    }
+  ],
+  "closed": [
+    {
+      "symbol": "XTZUSDT",
+      "direction": "sell",
       "entry": 0.195,
-      "sl": 0.2076862128347116,
-      "tp": 0.18231378716528843,
+      "exit": 0.1908,
+      "outcome": "time",
       "lots": 38208.15130514573,
+      "pnl": 145.19,
       "open_time": "2026-12-07 20:00:00+00:00",
-      "cost": 15.283260522058292,
-      "margin": 372.52947522517087,
-      "atr": 0.006343106417355791,
+      "close_time": "2026-12-11 20:00:00+00:00",
+      "balance_after": 5145.19,
       "rule": {
         "direction": "sell",
         "when": [
@@ -24,7 +47,6 @@
       "regime_at_open": "down"
     }
   ],
-  "closed": [],
   "history": [
     {
       "time": "2026-12-07 11:55:23.179750+00:00",
@@ -69,6 +91,11 @@
     {
       "time": "2026-12-11 21:28:12.483789+00:00",
       "balance": 5000.0,
+      "open_positions": 1
+    },
+    {
+      "time": "2026-12-12 11:25:00.904421+00:00",
+      "balance": 5145.19,
       "open_positions": 1
     }
   ],

@@ -1,6 +1,29 @@
 {
   "balance": 5366.882172844697,
-  "open": [],
+  "open": [
+    {
+      "symbol": "SEIUSDT",
+      "direction": "sell",
+      "entry": 0.02924,
+      "sl": 0.03080943778292047,
+      "tp": 0.027670562217079527,
+      "lots": 321478.4179291792,
+      "open_time": "2026-12-12 04:00:00+00:00",
+      "cost": 32.14784179291792,
+      "margin": 470.00144701246,
+      "atr": 0.000784718891460236,
+      "rule": {
+        "direction": "sell",
+        "when": [
+          "trend_down",
+          "ema_fast_below",
+          "weekend"
+        ],
+        "regime": "down"
+      },
+      "regime_at_open": "down"
+    }
+  ],
   "closed": [
     {
       "symbol": "SEIUSDT",
@@ -289,6 +312,11 @@
       "time": "2026-12-11 21:28:12.483789+00:00",
       "balance": 5366.88,
       "open_positions": 0
+    },
+    {
+      "time": "2026-12-12 11:25:00.904421+00:00",
+      "balance": 5366.88,
+      "open_positions": 1
     }
   ],
   "cand_born": "2026-11-23T03:26:09.943637+00:00"
