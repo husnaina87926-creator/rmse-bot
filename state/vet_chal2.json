@@ -1,23 +1,22 @@
 {
-  "balance": 6113.272214127694,
+  "balance": 6313.278127696093,
   "open": [
     {
       "symbol": "VETUSDT",
       "direction": "sell",
-      "entry": 0.004045,
-      "sl": 0.004332484935965452,
-      "tp": 0.0037575150640345484,
-      "lots": 2061916.6347257672,
-      "open_time": "2026-12-09 00:00:00+00:00",
-      "cost": 18.557249712531906,
-      "margin": 417.02263937328644,
-      "atr": 0.00014374246798272587,
+      "entry": 0.003965,
+      "sl": 0.004126757957583922,
+      "tp": 0.003803242042416078,
+      "lots": 3697208.7374571217,
+      "open_time": "2026-12-13 12:00:00+00:00",
+      "cost": 33.2748786371141,
+      "margin": 732.9716322008743,
+      "atr": 8.087897879196089e-05,
       "rule": {
         "direction": "sell",
         "when": [
           "rsi_bear",
-          "high_vol",
-          "strong_trend"
+          "weekend"
         ],
         "regime": "down"
       },
@@ -164,6 +163,28 @@
       "open_time": "2026-12-04 12:00:00+00:00",
       "close_time": "2026-12-04 20:00:00+00:00",
       "balance_after": 6113.27,
+      "rule": {
+        "direction": "sell",
+        "when": [
+          "rsi_bear",
+          "high_vol",
+          "strong_trend"
+        ],
+        "regime": "down"
+      },
+      "regime_at_open": "down"
+    },
+    {
+      "symbol": "VETUSDT",
+      "direction": "sell",
+      "entry": 0.004045,
+      "exit": 0.00394,
+      "outcome": "time",
+      "lots": 2061916.6347257672,
+      "pnl": 200.01,
+      "open_time": "2026-12-09 00:00:00+00:00",
+      "close_time": "2026-12-13 00:00:00+00:00",
+      "balance_after": 6313.28,
       "rule": {
         "direction": "sell",
         "when": [
@@ -965,6 +986,11 @@
     {
       "time": "2026-12-13 03:08:23.208137+00:00",
       "balance": 6113.27,
+      "open_positions": 1
+    },
+    {
+      "time": "2026-12-13 17:42:51.813154+00:00",
+      "balance": 6313.28,
       "open_positions": 1
     }
   ],
