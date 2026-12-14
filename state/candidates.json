@@ -117,6 +117,22 @@
       "pf": 1.46,
       "slot": 1,
       "born": "2026-11-09T02:17:11.084497+00:00"
+    },
+    {
+      "rule": {
+        "direction": "sell",
+        "when": [
+          "ema_fast_above",
+          "rsi_bull",
+          "sweep_up"
+        ],
+        "regime": "down"
+      },
+      "score": 3018.47,
+      "return": 4024.62,
+      "pf": 1.19,
+      "slot": 2,
+      "born": "2026-12-14T10:22:45.875538+00:00"
     }
   ],
   "SOLUSDT": [
@@ -305,7 +321,7 @@
         ],
         "regime": "down"
       },
-      "score": 15189.79,
+      "score": 13786.65,
       "return": 11703.84,
       "pf": 1.47,
       "slot": 2,
@@ -313,21 +329,6 @@
     }
   ],
   "VETUSDT": [
-    {
-      "rule": {
-        "direction": "sell",
-        "when": [
-          "rsi_bear",
-          "weekend"
-        ],
-        "regime": "down"
-      },
-      "score": 41300.1,
-      "return": 41300.1,
-      "pf": 2.24,
-      "slot": 1,
-      "born": "2026-10-26T00:56:31.012183+00:00"
-    },
     {
       "rule": {
         "direction": "sell",
@@ -443,24 +444,40 @@
       "pf": 1.14,
       "slot": 2,
       "born": "2026-11-09T02:19:13.250306+00:00"
-    }
-  ],
-  "HBARUSDT": [
+    },
     {
       "rule": {
         "direction": "sell",
         "when": [
-          "ema_fast_below",
-          "rsi_bear"
+          "trend_down",
+          "low_vol",
+          "session_london"
         ],
         "regime": "down"
       },
-      "score": 24286.12,
-      "return": 24286.12,
-      "pf": 1.24,
+      "score": 38052.08,
+      "return": 38052.08,
+      "pf": 1.64,
       "slot": 0,
-      "born": "2026-10-26T00:57:16.407053+00:00"
+      "born": "2026-12-14T10:23:56.720617+00:00"
     },
+    {
+      "rule": {
+        "direction": "sell",
+        "when": [
+          "trend_down",
+          "low_vol"
+        ],
+        "regime": "down"
+      },
+      "score": 37356.15,
+      "return": 37356.15,
+      "pf": 1.64,
+      "slot": 1,
+      "born": "2026-12-14T10:23:56.720781+00:00"
+    }
+  ],
+  "HBARUSDT": [
     {
       "rule": {
         "direction": "sell",
@@ -492,6 +509,21 @@
       "pf": 1.56,
       "slot": 2,
       "born": "2026-11-30T03:55:55.817907+00:00"
+    },
+    {
+      "rule": {
+        "direction": "sell",
+        "when": [
+          "rsi_bear",
+          "strong_trend"
+        ],
+        "regime": "down"
+      },
+      "score": 46308.87,
+      "return": 46308.87,
+      "pf": 1.51,
+      "slot": 0,
+      "born": "2026-12-14T10:24:08.395316+00:00"
     }
   ]
 }
