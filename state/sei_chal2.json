@@ -1,29 +1,6 @@
 {
-  "balance": 5366.882172844697,
-  "open": [
-    {
-      "symbol": "SEIUSDT",
-      "direction": "sell",
-      "entry": 0.02924,
-      "sl": 0.03080943778292047,
-      "tp": 0.027670562217079527,
-      "lots": 321478.4179291792,
-      "open_time": "2026-12-12 04:00:00+00:00",
-      "cost": 32.14784179291792,
-      "margin": 470.00144701246,
-      "atr": 0.000784718891460236,
-      "rule": {
-        "direction": "sell",
-        "when": [
-          "trend_down",
-          "ema_fast_below",
-          "weekend"
-        ],
-        "regime": "down"
-      },
-      "regime_at_open": "down"
-    }
-  ],
+  "balance": 5360.452604486114,
+  "open": [],
   "closed": [
     {
       "symbol": "SEIUSDT",
@@ -86,6 +63,28 @@
           "rsi_bear",
           "high_vol",
           "strong_trend"
+        ],
+        "regime": "down"
+      },
+      "regime_at_open": "down"
+    },
+    {
+      "symbol": "SEIUSDT",
+      "direction": "sell",
+      "entry": 0.02924,
+      "exit": 0.02916,
+      "outcome": "time",
+      "lots": 321478.4179291792,
+      "pnl": -6.43,
+      "open_time": "2026-12-12 04:00:00+00:00",
+      "close_time": "2026-12-16 04:00:00+00:00",
+      "balance_after": 5360.45,
+      "rule": {
+        "direction": "sell",
+        "when": [
+          "trend_down",
+          "ema_fast_below",
+          "weekend"
         ],
         "regime": "down"
       },
@@ -342,6 +341,11 @@
       "time": "2026-12-15 23:52:40.328968+00:00",
       "balance": 5366.88,
       "open_positions": 1
+    },
+    {
+      "time": "2026-12-16 11:10:51.108486+00:00",
+      "balance": 5360.45,
+      "open_positions": 0
     }
   ],
   "cand_born": "2026-11-23T03:26:09.943637+00:00"
