@@ -1,6 +1,29 @@
 {
   "balance": 5000.0,
-  "open": [],
+  "open": [
+    {
+      "symbol": "ETHUSDT",
+      "direction": "sell",
+      "entry": 1488.8,
+      "sl": 1564.2813002195578,
+      "tp": 1413.318699780442,
+      "lots": 6.136377287214492,
+      "open_time": "2026-12-17 16:00:00+00:00",
+      "cost": 36.81826372328695,
+      "margin": 456.7919252602467,
+      "atr": 37.7406501097789,
+      "rule": {
+        "direction": "sell",
+        "when": [
+          "ema_fast_above",
+          "rsi_bull",
+          "sweep_up"
+        ],
+        "regime": "down"
+      },
+      "regime_at_open": "down"
+    }
+  ],
   "closed": [],
   "history": [
     {
@@ -42,6 +65,11 @@
       "time": "2026-12-17 19:32:00.658220+00:00",
       "balance": 5000.0,
       "open_positions": 0
+    },
+    {
+      "time": "2026-12-17 23:05:54.297296+00:00",
+      "balance": 5000.0,
+      "open_positions": 1
     }
   ],
   "cand_born": "2026-12-14T10:22:45.875538+00:00"
