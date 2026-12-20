@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-20T11:11:00.951218+00:00",
+  "ts": "2026-12-20T16:09:43.562760+00:00",
   "by_account": {
     "gold": [
       {
@@ -9,20 +9,8 @@
           "regime": "down",
           "vals": {
             "trend_up": false,
-            "rsi_overbought": false,
-            "high_vol": false
-          }
-        }
-      },
-      {
-        "symbol": "XAUUSD",
-        "reason": "conditions",
-        "values": {
-          "regime": "down",
-          "vals": {
-            "trend_up": false,
-            "rsi_overbought": false,
-            "high_vol": false
+            "rsi_overbought": true,
+            "high_vol": true
           }
         }
       }
@@ -324,7 +312,7 @@
             "strong_trend": true,
             "rsi_overbought": false,
             "trend_down": true,
-            "vol_quiet": true
+            "vol_quiet": false
           }
         }
       },
@@ -339,7 +327,7 @@
             "strong_trend": true,
             "rsi_overbought": false,
             "ema_fast_below": false,
-            "vol_quiet": true,
+            "vol_quiet": false,
             "weekend": true
           }
         }
@@ -443,7 +431,7 @@
             "strong_trend": true,
             "rsi_overbought": false,
             "weak_trend": false,
-            "session_london": false
+            "session_london": true
           }
         }
       },
@@ -516,7 +504,7 @@
         "values": {
           "regime": "down",
           "vals": {
-            "rsi_bear": false,
+            "rsi_bear": true,
             "high_vol": false,
             "strong_trend": false,
             "rsi_overbought": false
@@ -531,7 +519,7 @@
         "values": {
           "regime": "down",
           "vals": {
-            "rsi_bear": false,
+            "rsi_bear": true,
             "high_vol": false,
             "strong_trend": true,
             "rsi_overbought": false
@@ -544,38 +532,11 @@
         "values": {
           "regime": "down",
           "vals": {
-            "rsi_bear": false,
+            "rsi_bear": true,
             "high_vol": false,
             "strong_trend": true,
             "rsi_overbought": false,
             "ema_fast_below": false
-          }
-        }
-      },
-      {
-        "symbol": "HBARUSDT",
-        "reason": "conditions",
-        "values": {
-          "regime": "down",
-          "vals": {
-            "rsi_bear": false,
-            "high_vol": false,
-            "strong_trend": true,
-            "rsi_overbought": false,
-            "trend_down": true
-          }
-        }
-      },
-      {
-        "symbol": "HBARUSDT",
-        "reason": "conditions",
-        "values": {
-          "regime": "down",
-          "vals": {
-            "rsi_bear": false,
-            "high_vol": false,
-            "strong_trend": true,
-            "rsi_overbought": false
           }
         }
       }

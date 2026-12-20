@@ -1,27 +1,6 @@
 {
-  "balance": 2286.105286385072,
-  "open": [
-    {
-      "symbol": "XAUUSD",
-      "direction": "sell",
-      "entry": 3653.96226,
-      "sl": 3654.396631218474,
-      "tp": 3653.5278887815257,
-      "lots": 2.739913884572759,
-      "open_time": "2026-12-20 10:45:00+00:00",
-      "cost": 109.59655538291037,
-      "margin": 2002.3083859757714,
-      "atr": 0.2171856092369377,
-      "rule": {
-        "direction": "sell",
-        "when": [
-          "rsi_bear",
-          "weekend"
-        ]
-      },
-      "regime_at_open": "down"
-    }
-  ],
+  "balance": 2057.4947577465646,
+  "open": [],
   "closed": [
     {
       "symbol": "XAUUSD",
@@ -394,6 +373,26 @@
       "open_time": "2026-12-20 00:15:00+00:00",
       "close_time": "2026-12-20 06:15:00+00:00",
       "balance_after": 2286.11,
+      "rule": {
+        "direction": "sell",
+        "when": [
+          "rsi_bear",
+          "weekend"
+        ]
+      },
+      "regime_at_open": "down"
+    },
+    {
+      "symbol": "XAUUSD",
+      "direction": "sell",
+      "entry": 3653.96226,
+      "exit": 3654.39663,
+      "outcome": "loss",
+      "lots": 2.739913884572759,
+      "pnl": -228.61,
+      "open_time": "2026-12-20 10:45:00+00:00",
+      "close_time": "2026-12-20 14:15:00+00:00",
+      "balance_after": 2057.49,
       "rule": {
         "direction": "sell",
         "when": [
@@ -1734,6 +1733,11 @@
       "time": "2026-12-20 11:11:00.951218+00:00",
       "balance": 2286.11,
       "open_positions": 1
+    },
+    {
+      "time": "2026-12-20 16:09:43.562760+00:00",
+      "balance": 2057.49,
+      "open_positions": 0
     }
   ],
   "cand_born": "2026-10-12T01:59:32.121738+00:00"
