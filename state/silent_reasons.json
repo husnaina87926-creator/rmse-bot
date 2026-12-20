@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-19T21:54:20.289718+00:00",
+  "ts": "2026-12-20T00:30:56.871828+00:00",
   "by_account": {
     "gold": [
       {
@@ -23,35 +23,6 @@
             "trend_up": false,
             "rsi_overbought": false,
             "high_vol": false
-          }
-        }
-      },
-      {
-        "symbol": "XAUUSD",
-        "reason": "conditions",
-        "values": {
-          "regime": "down",
-          "vals": {
-            "trend_up": false,
-            "rsi_overbought": false,
-            "high_vol": false,
-            "rsi_bear": false,
-            "weekend": true
-          }
-        }
-      },
-      {
-        "symbol": "XAUUSD",
-        "reason": "conditions",
-        "values": {
-          "regime": "down",
-          "vals": {
-            "trend_up": false,
-            "rsi_overbought": false,
-            "high_vol": false,
-            "ema_fast_below": true,
-            "rsi_bear": false,
-            "weekend": true
           }
         }
       }
@@ -220,7 +191,7 @@
           "vals": {
             "rsi_oversold": false,
             "high_vol": false,
-            "strong_trend": false,
+            "strong_trend": true,
             "rsi_overbought": false
           }
         }
@@ -233,7 +204,7 @@
           "vals": {
             "rsi_oversold": false,
             "high_vol": false,
-            "strong_trend": false,
+            "strong_trend": true,
             "rsi_overbought": false,
             "rsi_bull": true,
             "low_vol": true,
@@ -249,7 +220,7 @@
           "vals": {
             "rsi_oversold": false,
             "high_vol": false,
-            "strong_trend": false,
+            "strong_trend": true,
             "rsi_overbought": false,
             "rsi_bull": true,
             "weekend": true
@@ -518,7 +489,7 @@
             "strong_trend": true,
             "rsi_overbought": false,
             "weak_trend": false,
-            "vol_quiet": false
+            "vol_quiet": true
           }
         }
       }
