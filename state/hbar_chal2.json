@@ -1,6 +1,29 @@
 {
   "balance": 4500.0,
-  "open": [],
+  "open": [
+    {
+      "symbol": "HBARUSDT",
+      "direction": "sell",
+      "entry": 0.04445,
+      "sl": 0.046213104499523344,
+      "tp": 0.04268689550047666,
+      "lots": 236455.7490735316,
+      "open_time": "2026-12-22 12:00:00+00:00",
+      "cost": 33.10380487029442,
+      "margin": 525.522902315924,
+      "atr": 0.0008815522497616704,
+      "rule": {
+        "direction": "sell",
+        "when": [
+          "ema_fast_below",
+          "rsi_bear",
+          "strong_trend"
+        ],
+        "regime": "down"
+      },
+      "regime_at_open": "down"
+    }
+  ],
   "closed": [
     {
       "symbol": "HBARUSDT",
@@ -315,6 +338,11 @@
       "time": "2026-12-22 08:31:19.522197+00:00",
       "balance": 4500.0,
       "open_positions": 0
+    },
+    {
+      "time": "2026-12-22 16:11:10.679614+00:00",
+      "balance": 4500.0,
+      "open_positions": 1
     }
   ],
   "cand_born": "2026-11-30T03:55:55.817766+00:00"
