@@ -1,6 +1,29 @@
 {
   "balance": 4445.5272769686035,
-  "open": [],
+  "open": [
+    {
+      "symbol": "MANAUSDT",
+      "direction": "sell",
+      "entry": 0.0472,
+      "sl": 0.04917669911134674,
+      "tp": 0.045223300888653256,
+      "lots": 212025.0470327701,
+      "open_time": "2026-12-22 20:00:00+00:00",
+      "cost": 25.443005643932413,
+      "margin": 500.37911099733736,
+      "atr": 0.0009883495556733722,
+      "rule": {
+        "direction": "sell",
+        "when": [
+          "rsi_bear",
+          "high_vol",
+          "strong_trend"
+        ],
+        "regime": "down"
+      },
+      "regime_at_open": "down"
+    }
+  ],
   "closed": [
     {
       "symbol": "MANAUSDT",
@@ -158,11 +181,6 @@
     }
   ],
   "history": [
-    {
-      "time": "2026-08-13 16:02:20.070853+00:00",
-      "balance": 4532.98,
-      "open_positions": 0
-    },
     {
       "time": "2026-08-13 17:12:22.713008+00:00",
       "balance": 4532.98,
@@ -5157,6 +5175,11 @@
       "time": "2026-12-22 21:29:04.083156+00:00",
       "balance": 4445.53,
       "open_positions": 0
+    },
+    {
+      "time": "2026-12-23 01:39:42.688965+00:00",
+      "balance": 4445.53,
+      "open_positions": 1
     }
   ]
 }
