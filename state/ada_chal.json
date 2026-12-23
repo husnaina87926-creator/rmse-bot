@@ -1,6 +1,29 @@
 {
   "balance": 5000.0,
-  "open": [],
+  "open": [
+    {
+      "symbol": "ADAUSDT",
+      "direction": "sell",
+      "entry": 0.1257,
+      "sl": 0.13522006860789199,
+      "tp": 0.11617993139210801,
+      "lots": 50916.141216994234,
+      "open_time": "2026-12-23 00:00:00+00:00",
+      "cost": 15.27484236509827,
+      "margin": 320.0079475488088,
+      "atr": 0.004760034303945994,
+      "rule": {
+        "direction": "sell",
+        "when": [
+          "rsi_bear",
+          "high_vol",
+          "strong_trend"
+        ],
+        "regime": "down"
+      },
+      "regime_at_open": "down"
+    }
+  ],
   "closed": [],
   "history": [
     {
@@ -42,6 +65,11 @@
       "time": "2026-12-23 01:39:42.688965+00:00",
       "balance": 5000.0,
       "open_positions": 0
+    },
+    {
+      "time": "2026-12-23 07:52:10.033384+00:00",
+      "balance": 5000.0,
+      "open_positions": 1
     }
   ],
   "cand_born": "2026-12-21T01:45:46.200688+00:00"
