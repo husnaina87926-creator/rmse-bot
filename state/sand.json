@@ -1,29 +1,6 @@
 {
-  "balance": 4256.963318755548,
-  "open": [
-    {
-      "symbol": "SANDUSDT",
-      "direction": "sell",
-      "entry": 0.02813,
-      "sl": 0.029566922366084568,
-      "tp": 0.02669307763391543,
-      "lots": 276979.7234196349,
-      "open_time": "2026-12-22 20:00:00+00:00",
-      "cost": 27.697972341963492,
-      "margin": 389.5719809897165,
-      "atr": 0.0007184611830422837,
-      "rule": {
-        "direction": "sell",
-        "when": [
-          "rsi_bear",
-          "high_vol",
-          "strong_trend"
-        ],
-        "regime": "down"
-      },
-      "regime_at_open": "down"
-    }
-  ],
+  "balance": 4627.263705947176,
+  "open": [],
   "closed": [
     {
       "symbol": "SANDUSDT",
@@ -266,14 +243,31 @@
         "regime": "down"
       },
       "regime_at_open": "down"
+    },
+    {
+      "symbol": "SANDUSDT",
+      "direction": "sell",
+      "entry": 0.02813,
+      "exit": 0.02669,
+      "outcome": "tp",
+      "lots": 276979.7234196349,
+      "pnl": 370.3,
+      "open_time": "2026-12-22 20:00:00+00:00",
+      "close_time": "2026-12-23 12:00:00+00:00",
+      "balance_after": 4627.26,
+      "rule": {
+        "direction": "sell",
+        "when": [
+          "rsi_bear",
+          "high_vol",
+          "strong_trend"
+        ],
+        "regime": "down"
+      },
+      "regime_at_open": "down"
     }
   ],
   "history": [
-    {
-      "time": "2026-08-13 19:19:41.730623+00:00",
-      "balance": 4896.56,
-      "open_positions": 0
-    },
     {
       "time": "2026-08-13 20:04:02.099297+00:00",
       "balance": 4896.56,
@@ -5268,6 +5262,11 @@
       "time": "2026-12-23 15:33:05.674099+00:00",
       "balance": 4256.96,
       "open_positions": 1
+    },
+    {
+      "time": "2026-12-23 20:54:13.185291+00:00",
+      "balance": 4627.26,
+      "open_positions": 0
     }
   ]
 }
