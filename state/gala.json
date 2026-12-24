@@ -1,29 +1,6 @@
 {
-  "balance": 4957.638983868159,
-  "open": [
-    {
-      "symbol": "GALAUSDT",
-      "direction": "sell",
-      "entry": 0.000826,
-      "sl": 0.0008956573401267268,
-      "tp": 0.0007563426598732732,
-      "lots": 6676294.862443907,
-      "open_time": "2026-12-23 20:00:00+00:00",
-      "cost": 30.710956367241973,
-      "margin": 275.7309778189334,
-      "atr": 3.4828670063363396e-05,
-      "rule": {
-        "direction": "sell",
-        "when": [
-          "rsi_bear",
-          "high_vol",
-          "strong_trend"
-        ],
-        "regime": "down"
-      },
-      "regime_at_open": "down"
-    }
-  ],
+  "balance": 4461.875085481343,
+  "open": [],
   "closed": [
     {
       "symbol": "GALAUSDT",
@@ -266,14 +243,31 @@
         "regime": "down"
       },
       "regime_at_open": "down"
+    },
+    {
+      "symbol": "GALAUSDT",
+      "direction": "sell",
+      "entry": 0.000826,
+      "exit": 0.0009,
+      "outcome": "loss",
+      "lots": 6676294.862443907,
+      "pnl": -495.76,
+      "open_time": "2026-12-23 20:00:00+00:00",
+      "close_time": "2026-12-24 16:00:00+00:00",
+      "balance_after": 4461.88,
+      "rule": {
+        "direction": "sell",
+        "when": [
+          "rsi_bear",
+          "high_vol",
+          "strong_trend"
+        ],
+        "regime": "down"
+      },
+      "regime_at_open": "down"
     }
   ],
   "history": [
-    {
-      "time": "2026-08-13 23:02:41.710524+00:00",
-      "balance": 5842.97,
-      "open_positions": 0
-    },
     {
       "time": "2026-08-13 23:58:44.427713+00:00",
       "balance": 5842.97,
@@ -5268,6 +5262,11 @@
       "time": "2026-12-24 15:01:15.111237+00:00",
       "balance": 4957.64,
       "open_positions": 1
+    },
+    {
+      "time": "2026-12-24 20:39:16.129117+00:00",
+      "balance": 4461.88,
+      "open_positions": 0
     }
   ]
 }

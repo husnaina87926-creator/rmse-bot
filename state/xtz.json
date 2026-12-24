@@ -1,29 +1,6 @@
 {
-  "balance": 6123.626307000447,
-  "open": [
-    {
-      "symbol": "XTZUSDT",
-      "direction": "sell",
-      "entry": 0.1796,
-      "sl": 0.19059897614063395,
-      "tp": 0.16860102385936607,
-      "lots": 53720.84502547164,
-      "open_time": "2026-12-21 12:00:00+00:00",
-      "cost": 21.488338010188656,
-      "margin": 482.4131883287353,
-      "atr": 0.005499488070316969,
-      "rule": {
-        "direction": "sell",
-        "when": [
-          "rsi_bear",
-          "high_vol",
-          "strong_trend"
-        ],
-        "regime": "down"
-      },
-      "regime_at_open": "down"
-    }
-  ],
+  "balance": 5511.263676300402,
+  "open": [],
   "closed": [
     {
       "symbol": "XTZUSDT",
@@ -156,14 +133,31 @@
         "regime": "down"
       },
       "regime_at_open": "down"
+    },
+    {
+      "symbol": "XTZUSDT",
+      "direction": "sell",
+      "entry": 0.1796,
+      "exit": 0.1906,
+      "outcome": "loss",
+      "lots": 53720.84502547164,
+      "pnl": -612.36,
+      "open_time": "2026-12-21 12:00:00+00:00",
+      "close_time": "2026-12-24 12:00:00+00:00",
+      "balance_after": 5511.26,
+      "rule": {
+        "direction": "sell",
+        "when": [
+          "rsi_bear",
+          "high_vol",
+          "strong_trend"
+        ],
+        "regime": "down"
+      },
+      "regime_at_open": "down"
     }
   ],
   "history": [
-    {
-      "time": "2026-08-13 23:02:41.710524+00:00",
-      "balance": 5544.48,
-      "open_positions": 0
-    },
     {
       "time": "2026-08-13 23:58:44.427713+00:00",
       "balance": 5544.48,
@@ -5158,6 +5152,11 @@
       "time": "2026-12-24 15:01:15.111237+00:00",
       "balance": 6123.63,
       "open_positions": 1
+    },
+    {
+      "time": "2026-12-24 20:39:16.129117+00:00",
+      "balance": 5511.26,
+      "open_positions": 0
     }
   ]
 }
