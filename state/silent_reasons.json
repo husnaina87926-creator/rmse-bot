@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-24T20:39:16.129117+00:00",
+  "ts": "2026-12-25T00:47:49.889179+00:00",
   "by_account": {
     "gold": [
       {
@@ -49,7 +49,7 @@
             "trend_up": true,
             "rsi_overbought": false,
             "high_vol": false,
-            "ema_fast_below": true,
+            "ema_fast_below": false,
             "rsi_bear": false,
             "weekend": false
           }
@@ -348,7 +348,36 @@
         }
       }
     ],
-    "sei": [],
+    "sei": [
+      {
+        "symbol": "SEIUSDT",
+        "reason": "conditions",
+        "values": {
+          "regime": "down",
+          "vals": {
+            "rsi_bear": false,
+            "high_vol": true,
+            "strong_trend": false,
+            "rsi_overbought": false
+          }
+        }
+      },
+      {
+        "symbol": "SEIUSDT",
+        "reason": "conditions",
+        "values": {
+          "regime": "down",
+          "vals": {
+            "rsi_bear": false,
+            "high_vol": true,
+            "strong_trend": false,
+            "rsi_overbought": false,
+            "low_vol": false,
+            "weekend": false
+          }
+        }
+      }
+    ],
     "vet": [],
     "gala": [],
     "xtz": [],
