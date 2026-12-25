@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-25T00:47:49.889179+00:00",
+  "ts": "2026-12-25T07:26:31.591187+00:00",
   "by_account": {
     "gold": [
       {
@@ -328,7 +328,7 @@
             "strong_trend": true,
             "rsi_overbought": false,
             "trend_down": true,
-            "vol_quiet": false
+            "vol_quiet": true
           }
         }
       },
@@ -343,7 +343,7 @@
             "strong_trend": true,
             "rsi_overbought": false,
             "low_vol": false,
-            "vol_quiet": false
+            "vol_quiet": true
           }
         }
       }
