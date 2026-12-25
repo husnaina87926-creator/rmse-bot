@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-25T07:26:31.591187+00:00",
+  "ts": "2026-12-25T15:01:21.091423+00:00",
   "by_account": {
     "gold": [
       {
@@ -149,7 +149,7 @@
             "high_vol": false,
             "strong_trend": false,
             "rsi_overbought": false,
-            "trend_up": false,
+            "trend_up": true,
             "weekend": false
           }
         }
@@ -236,7 +236,7 @@
           "regime": "down",
           "vals": {
             "rsi_bear": false,
-            "high_vol": true,
+            "high_vol": false,
             "strong_trend": true,
             "rsi_overbought": false
           }
@@ -249,7 +249,7 @@
           "regime": "down",
           "vals": {
             "rsi_bear": false,
-            "high_vol": true,
+            "high_vol": false,
             "strong_trend": true,
             "rsi_overbought": false,
             "trend_down": true,
@@ -264,7 +264,7 @@
           "regime": "down",
           "vals": {
             "rsi_bear": false,
-            "high_vol": true,
+            "high_vol": false,
             "strong_trend": true,
             "rsi_overbought": false,
             "trend_down": true,
@@ -279,7 +279,7 @@
           "regime": "down",
           "vals": {
             "rsi_bear": false,
-            "high_vol": true,
+            "high_vol": false,
             "strong_trend": true,
             "rsi_overbought": false,
             "ema_fast_below": false,
@@ -297,7 +297,7 @@
           "regime": "down",
           "vals": {
             "rsi_bear": false,
-            "high_vol": true,
+            "high_vol": false,
             "strong_trend": true,
             "rsi_overbought": false
           }
@@ -310,7 +310,7 @@
           "regime": "down",
           "vals": {
             "rsi_bear": false,
-            "high_vol": true,
+            "high_vol": false,
             "strong_trend": true,
             "rsi_overbought": false,
             "weekend": false
@@ -324,11 +324,11 @@
           "regime": "down",
           "vals": {
             "rsi_bear": false,
-            "high_vol": true,
+            "high_vol": false,
             "strong_trend": true,
             "rsi_overbought": false,
             "trend_down": true,
-            "vol_quiet": true
+            "vol_quiet": false
           }
         }
       },
@@ -339,11 +339,11 @@
           "regime": "down",
           "vals": {
             "rsi_bear": false,
-            "high_vol": true,
+            "high_vol": false,
             "strong_trend": true,
             "rsi_overbought": false,
-            "low_vol": false,
-            "vol_quiet": true
+            "low_vol": true,
+            "vol_quiet": false
           }
         }
       }
@@ -356,8 +356,8 @@
           "regime": "down",
           "vals": {
             "rsi_bear": false,
-            "high_vol": true,
-            "strong_trend": false,
+            "high_vol": false,
+            "strong_trend": true,
             "rsi_overbought": false
           }
         }
@@ -369,10 +369,10 @@
           "regime": "down",
           "vals": {
             "rsi_bear": false,
-            "high_vol": true,
-            "strong_trend": false,
+            "high_vol": false,
+            "strong_trend": true,
             "rsi_overbought": false,
-            "low_vol": false,
+            "low_vol": true,
             "weekend": false
           }
         }
@@ -392,7 +392,7 @@
           "vals": {
             "rsi_bear": false,
             "high_vol": true,
-            "strong_trend": false,
+            "strong_trend": true,
             "rsi_overbought": false
           }
         }
@@ -405,7 +405,7 @@
           "vals": {
             "rsi_bear": false,
             "high_vol": true,
-            "strong_trend": false,
+            "strong_trend": true,
             "rsi_overbought": false,
             "trend_down": true
           }
@@ -419,7 +419,7 @@
           "vals": {
             "rsi_bear": false,
             "high_vol": true,
-            "strong_trend": false,
+            "strong_trend": true,
             "rsi_overbought": false
           }
         }
