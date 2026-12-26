@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-26T18:39:13.876872+00:00",
+  "ts": "2026-12-26T22:26:53.887652+00:00",
   "by_account": {
     "gold": [
       {
@@ -212,22 +212,6 @@
             "rsi_overbought": false
           }
         }
-      },
-      {
-        "symbol": "DOGEUSDT",
-        "reason": "conditions",
-        "values": {
-          "regime": "down",
-          "vals": {
-            "rsi_bear": true,
-            "high_vol": false,
-            "strong_trend": false,
-            "rsi_overbought": false,
-            "ema_fast_below": false,
-            "vol_quiet": true,
-            "weekend": true
-          }
-        }
       }
     ],
     "op": [
@@ -237,7 +221,7 @@
         "values": {
           "regime": "down",
           "vals": {
-            "rsi_bear": false,
+            "rsi_bear": true,
             "high_vol": false,
             "strong_trend": true,
             "rsi_overbought": false
@@ -250,26 +234,11 @@
         "values": {
           "regime": "down",
           "vals": {
-            "rsi_bear": false,
+            "rsi_bear": true,
             "high_vol": false,
             "strong_trend": true,
             "rsi_overbought": false,
             "weekend": true
-          }
-        }
-      },
-      {
-        "symbol": "OPUSDT",
-        "reason": "conditions",
-        "values": {
-          "regime": "down",
-          "vals": {
-            "rsi_bear": false,
-            "high_vol": false,
-            "strong_trend": true,
-            "rsi_overbought": false,
-            "trend_down": true,
-            "vol_quiet": true
           }
         }
       }
