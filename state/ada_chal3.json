@@ -1,29 +1,6 @@
 {
-  "balance": 5134.665445602859,
-  "open": [
-    {
-      "symbol": "ADAUSDT",
-      "direction": "sell",
-      "entry": 0.1257,
-      "sl": 0.13522006860789199,
-      "tp": 0.11617993139210801,
-      "lots": 52287.47018606716,
-      "open_time": "2026-12-23 00:00:00+00:00",
-      "cost": 15.686241055820147,
-      "margin": 328.62675011943213,
-      "atr": 0.004760034303945994,
-      "rule": {
-        "direction": "sell",
-        "when": [
-          "rsi_bear",
-          "high_vol",
-          "strong_trend"
-        ],
-        "regime": "down"
-      },
-      "regime_at_open": "down"
-    }
-  ],
+  "balance": 5077.149228398185,
+  "open": [],
   "closed": [
     {
       "symbol": "ADAUSDT",
@@ -80,6 +57,28 @@
       "open_time": "2026-12-04 04:00:00+00:00",
       "close_time": "2026-12-04 20:00:00+00:00",
       "balance_after": 5134.67,
+      "rule": {
+        "direction": "sell",
+        "when": [
+          "rsi_bear",
+          "high_vol",
+          "strong_trend"
+        ],
+        "regime": "down"
+      },
+      "regime_at_open": "down"
+    },
+    {
+      "symbol": "ADAUSDT",
+      "direction": "sell",
+      "entry": 0.1257,
+      "exit": 0.1265,
+      "outcome": "time",
+      "lots": 52287.47018606716,
+      "pnl": -57.52,
+      "open_time": "2026-12-23 00:00:00+00:00",
+      "close_time": "2026-12-27 00:00:00+00:00",
+      "balance_after": 5077.15,
       "rule": {
         "direction": "sell",
         "when": [
@@ -702,6 +701,11 @@
       "time": "2026-12-27 01:47:52.254257+00:00",
       "balance": 5134.67,
       "open_positions": 1
+    },
+    {
+      "time": "2026-12-27 08:17:57.437652+00:00",
+      "balance": 5077.15,
+      "open_positions": 0
     }
   ],
   "cand_born": "2026-11-16T02:31:24.418821+00:00"
