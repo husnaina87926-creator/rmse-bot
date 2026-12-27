@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-27T15:31:22.816375+00:00",
+  "ts": "2026-12-27T20:03:14.103281+00:00",
   "by_account": {
     "gold": [
       {
@@ -359,54 +359,7 @@
       }
     ],
     "vet": [],
-    "gala": [
-      {
-        "symbol": "GALAUSDT",
-        "reason": "conditions",
-        "values": {
-          "regime": "down",
-          "vals": {
-            "rsi_bear": true,
-            "high_vol": false,
-            "strong_trend": false,
-            "rsi_overbought": false,
-            "weak_trend": false,
-            "weekend": true
-          }
-        }
-      },
-      {
-        "symbol": "GALAUSDT",
-        "reason": "conditions",
-        "values": {
-          "regime": "down",
-          "vals": {
-            "rsi_bear": true,
-            "high_vol": false,
-            "strong_trend": false,
-            "rsi_overbought": false,
-            "trend_down": true,
-            "ema_fast_below": true,
-            "weak_trend": false
-          }
-        }
-      },
-      {
-        "symbol": "GALAUSDT",
-        "reason": "conditions",
-        "values": {
-          "regime": "down",
-          "vals": {
-            "rsi_bear": true,
-            "high_vol": false,
-            "strong_trend": false,
-            "rsi_overbought": false,
-            "ema_fast_below": true,
-            "weak_trend": false
-          }
-        }
-      }
-    ],
+    "gala": [],
     "xtz": [
       {
         "symbol": "XTZUSDT",
