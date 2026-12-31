@@ -1,6 +1,27 @@
 {
   "balance": 5389.424026576091,
-  "open": [],
+  "open": [
+    {
+      "symbol": "SOLUSDT",
+      "direction": "sell",
+      "entry": 61.02,
+      "sl": 63.26897547624577,
+      "tp": 58.771024523754235,
+      "lots": 225.59561955175337,
+      "open_time": "2026-12-31 04:00:00+00:00",
+      "cost": 31.583386737245476,
+      "margin": 688.2922352523996,
+      "atr": 1.1244877381228846,
+      "rule": {
+        "direction": "sell",
+        "when": [
+          "sweep_up"
+        ],
+        "regime": "down"
+      },
+      "regime_at_open": "down"
+    }
+  ],
   "closed": [
     {
       "symbol": "SOLUSDT",
@@ -404,11 +425,6 @@
     }
   ],
   "history": [
-    {
-      "time": "2026-08-15 02:27:12.752247+00:00",
-      "balance": 5037.34,
-      "open_positions": 0
-    },
     {
       "time": "2026-08-15 03:18:48.527439+00:00",
       "balance": 5037.34,
@@ -5403,6 +5419,11 @@
       "time": "2026-12-31 03:26:35.163333+00:00",
       "balance": 5389.42,
       "open_positions": 0
+    },
+    {
+      "time": "2026-12-31 11:26:42.730929+00:00",
+      "balance": 5389.42,
+      "open_positions": 1
     }
   ],
   "cand_born": null
