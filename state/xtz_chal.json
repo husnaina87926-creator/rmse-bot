@@ -1,6 +1,29 @@
 {
   "balance": 5510.235241011327,
-  "open": [],
+  "open": [
+    {
+      "symbol": "XTZUSDT",
+      "direction": "sell",
+      "entry": 0.1882,
+      "sl": 0.19856591464890194,
+      "tp": 0.17783408535109807,
+      "lots": 51182.23040690129,
+      "open_time": "2027-01-01 20:00:00+00:00",
+      "cost": 20.472892162760516,
+      "margin": 481.62478812894113,
+      "atr": 0.005182957324450963,
+      "rule": {
+        "direction": "sell",
+        "when": [
+          "rsi_bear",
+          "high_vol",
+          "strong_trend"
+        ],
+        "regime": "down"
+      },
+      "regime_at_open": "down"
+    }
+  ],
   "closed": [
     {
       "symbol": "XTZUSDT",
@@ -509,6 +532,11 @@
       "time": "2027-01-01 21:50:05.467058+00:00",
       "balance": 5510.24,
       "open_positions": 0
+    },
+    {
+      "time": "2027-01-02 02:26:45.504035+00:00",
+      "balance": 5510.24,
+      "open_positions": 1
     }
   ],
   "cand_born": "2026-12-07T03:57:44.797025+00:00"

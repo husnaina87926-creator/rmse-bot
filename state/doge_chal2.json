@@ -1,29 +1,6 @@
 {
-  "balance": 6671.378289026629,
-  "open": [
-    {
-      "symbol": "DOGEUSDT",
-      "direction": "sell",
-      "entry": 0.04614,
-      "sl": 0.048032099553767,
-      "tp": 0.044247900446233,
-      "lots": 328299.7762909588,
-      "open_time": "2026-12-31 20:00:00+00:00",
-      "cost": 45.96196868073423,
-      "margin": 757.387583903242,
-      "atr": 0.0009460497768834991,
-      "rule": {
-        "direction": "sell",
-        "when": [
-          "trend_down",
-          "rsi_bear",
-          "vol_quiet"
-        ],
-        "regime": "down"
-      },
-      "regime_at_open": "down"
-    }
-  ],
+  "balance": 7246.592180567824,
+  "open": [],
   "closed": [
     {
       "symbol": "DOGEUSDT",
@@ -102,6 +79,28 @@
       "open_time": "2026-12-26 12:00:00+00:00",
       "close_time": "2026-12-28 04:00:00+00:00",
       "balance_after": 6671.38,
+      "rule": {
+        "direction": "sell",
+        "when": [
+          "trend_down",
+          "rsi_bear",
+          "vol_quiet"
+        ],
+        "regime": "down"
+      },
+      "regime_at_open": "down"
+    },
+    {
+      "symbol": "DOGEUSDT",
+      "direction": "sell",
+      "entry": 0.04614,
+      "exit": 0.04425,
+      "outcome": "tp",
+      "lots": 328299.7762909588,
+      "pnl": 575.21,
+      "open_time": "2026-12-31 20:00:00+00:00",
+      "close_time": "2027-01-01 20:00:00+00:00",
+      "balance_after": 7246.59,
       "rule": {
         "direction": "sell",
         "when": [
@@ -609,6 +608,11 @@
       "time": "2027-01-01 21:50:05.467058+00:00",
       "balance": 6671.38,
       "open_positions": 1
+    },
+    {
+      "time": "2027-01-02 02:26:45.504035+00:00",
+      "balance": 7246.59,
+      "open_positions": 0
     }
   ],
   "cand_born": "2026-11-30T03:53:58.339848+00:00"
