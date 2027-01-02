@@ -1,6 +1,28 @@
 {
   "balance": 4469.774687079212,
-  "open": [],
+  "open": [
+    {
+      "symbol": "OPUSDT",
+      "direction": "sell",
+      "entry": 0.0591,
+      "sl": 0.06281985434708635,
+      "tp": 0.055380145652913645,
+      "lots": 114029.10137213685,
+      "open_time": "2027-01-02 04:00:00+00:00",
+      "cost": 22.805820274427372,
+      "margin": 336.9559945546644,
+      "atr": 0.001859927173543179,
+      "rule": {
+        "direction": "sell",
+        "when": [
+          "high_vol",
+          "weekend"
+        ],
+        "regime": "down"
+      },
+      "regime_at_open": "down"
+    }
+  ],
   "closed": [
     {
       "symbol": "OPUSDT",
@@ -645,6 +667,11 @@
       "time": "2027-01-02 02:26:45.504035+00:00",
       "balance": 4469.77,
       "open_positions": 0
+    },
+    {
+      "time": "2027-01-02 09:29:27.846182+00:00",
+      "balance": 4469.77,
+      "open_positions": 1
     }
   ],
   "cand_born": "2026-11-23T03:25:55.460767+00:00"
